@@ -1,0 +1,87 @@
+<!doctype html>
+<!-- 목적: -->
+<!-- 청중: -->
+<!-- 목차
+  첫 번째:
+  두 번째:
+  세 번째:
+-->
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>발표 제목</title>
+  <script type="module" src="/main.js"></script>
+</head>
+<body>
+<!-- 모든 그림이 공유하는 화살표 머리. 숨겨진 슬라이드와 무관하게 참조하도록 슬라이드 밖에 작성 -->
+<svg width="0" height="0" class="absolute">
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto">
+    <path d="M0 1L10 5L0 9z" fill="context-stroke"/>
+  </marker>
+</svg>
+
+<div class="reveal">
+<div class="slides">
+
+<section>
+  <div>
+    <h1>발표 제목</h1>
+    <p class="mt-2 text-2xl font-medium text-accent">행사 이름</p>
+  </div>
+  <div class="mt-8 text-base leading-relaxed text-muted">
+    <p>이름</p>
+    <p>국민대학교 미래암호설계연구실(FDL)</p>
+    <p>이메일</p>
+  </div>
+  <aside class="notes">
+    <p class="gist">발표 주제</p>
+    <p>안녕하세요. 국민대학교 미래암호설계연구실 이름입니다.</p>
+  </aside>
+</section>
+
+<!-- data-section: 절이 시작하는 슬라이드에 절 제목을 지정. main.js가 슬라이드 위쪽에 절 목록을 표시하고 현재 절을 강조 -->
+<!-- fragment: 스크립트가 설명하는 순서대로 클릭 단계를 data-fragment-index로 지정. 아직 설명하지 않은 단계는 style.css가 흐리게 표시.
+     슬라이드 제목, 첫 설명 부분, 앞 슬라이드에서 설명한 부분, 기호 정의는 fragment로 지정하지 않음.
+     스크립트의 p.gist 다음 첫 문단은 처음 상태에, 다음 문단부터는 클릭 단계에 하나씩 대응하고, main.js가 둘째 문단부터 앞에 [클릭 n]을 표시 -->
+<section data-section="첫 번째">
+  <aside class="notes">
+    <p class="gist">첫 번째 절</p>
+    <p></p>
+  </aside>
+</section>
+
+<section data-section="두 번째">
+  <aside class="notes">
+    <p class="gist">두 번째 절</p>
+    <p></p>
+  </aside>
+</section>
+
+<section data-section="세 번째">
+  <aside class="notes">
+    <p class="gist">세 번째 절</p>
+    <p></p>
+  </aside>
+</section>
+
+<section>
+  <div>
+    <h1>발표 제목</h1>
+    <p class="mt-2 text-2xl font-medium text-accent">행사 이름</p>
+  </div>
+  <div class="mt-8 text-base leading-relaxed text-muted">
+    <p>이름</p>
+    <p>국민대학교 미래암호설계연구실(FDL)</p>
+    <p>이메일</p>
+  </div>
+  <aside class="notes">
+    <p class="gist">마무리 인사</p>
+    <p>이상으로 발표를 마치겠습니다. 감사합니다.</p>
+  </aside>
+</section>
+
+</div>
+</div>
+</body>
+</html>
